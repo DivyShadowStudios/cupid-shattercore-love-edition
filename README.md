@@ -1,5 +1,7 @@
 # SHATTERCÖRE: LÖVE EDITION
 
+[![SHATTERCÖRE: LÖVE EDITION](https://cupid.hackclub.com/api/games/5n614a8ks7/thumbnail.png?v=ab664a2eb94c)](https://cupid.hackclub.com/play/5n614a8ks7)
+
 Inspired by Dani's Triangle Game, Shattercore is my own spin on the concept, with more upgrades, different enemies, hordes and... hexagons because hexagons are cool :p
 
 Shattercore is a top-down dungeon roguelike where you explore procedurally generated floors, fight enemies, collect weapons, discover upgrades, open chests and try to survive increasingly challenging encounters.

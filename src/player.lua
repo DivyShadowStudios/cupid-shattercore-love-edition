@@ -101,6 +101,9 @@ end
 
 function Player:handleRotation(dt)
   local mx, my = love.mouse.getPosition()
+  if self.camera then
+    mx, my = self.camera:toWorld(mx, my)
+  end
 
   local dx = mx - self.x
   local dy = my - self.y
